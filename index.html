@@ -1,0 +1,39 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Password Strength Checker</title>
+
+    <!-- font awesome link here -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <!-- css link here -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+    <div class="parent-div">
+        <h1>Password Strength Checker</h1>
+
+        <button onclick="generatePassword()" id="GP-btn">Generate Password</button>
+
+        <div id="password-box-parent">
+
+            <h3>Your Password :</h3> 
+            
+            <div id="password-box"></div>
+
+        </div>
+
+            <h3 id="strength-result"></h3> 
+
+            <button id="copy-btn">Copy Password <i class="fa-regular fa-copy"></i></button>
+
+    </div>
+
+
+    <script src="script.js"></script>
+</body>
+</html>

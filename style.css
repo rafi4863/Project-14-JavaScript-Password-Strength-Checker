@@ -1,0 +1,103 @@
+
+body{
+    background-image: url(images/gettyimages-1141078949-612x612.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+
+
+.parent-div {
+    width: 600px;
+    height: 500px;
+    margin: 90px auto;
+    background-color: rgba(255, 255, 255, 0.1); /* translucent background */
+    backdrop-filter: blur(10px); /* blur effect */
+    -webkit-backdrop-filter: blur(10px); /* Safari support */
+    border-radius: 10px;
+    padding: 20px;
+    font-family: Arial, Helvetica, sans-serif;
+    border: 2px solid rgba(255, 255, 255, 0.3);
+}
+
+
+h1{
+    font-size: 40px;
+    font-weight: bolder;
+    margin: 16px auto;
+    text-align: center;
+    color: white;
+}
+
+#GP-btn{
+    margin-left: 220px;
+    margin-top: 20px;
+    padding: 7px 10px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    border: none;
+    border-radius: 5px;
+    background-color: green;
+    color: white;
+}
+#GP-btn:hover{
+    background-color: rgb(4, 155, 4);
+}
+
+#password-box-parent{
+    display: flex;
+    align-items: center;
+    margin-top: 20px;
+    justify-content: center;
+}
+
+#password-box{
+    width: 270px;
+    height: 30px;
+    border: 1px solid blue;
+    margin-left: 16px;
+    font-size: 22px;
+    text-align: center;
+    letter-spacing: 3px;
+    font-weight: bold;
+    padding: 5px;
+    background-color: rgb(238, 238, 132);
+    border: none;
+    border-radius: 4px;
+}
+
+#strength-result{
+    width: 300px;
+    margin-top: 40px;
+    margin: 40px auto;
+    padding: 5px;
+    text-align: center;
+    border: none;
+    border-radius: 5px;
+    color: white;
+}
+
+#copy-btn{
+    padding: 5px 10px;
+    border: none;
+    border-radius: 5px;
+    color: white;
+    background-color: purple;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 42px;
+    margin-left: 220px;
+}
+#copy-btn:hover{
+    background-color: rgb(163, 28, 163);
+}
+
+#copy-btn i{
+    margin-left: 10px;
+}
+
+
+
+
+
